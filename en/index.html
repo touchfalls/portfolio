@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7ec">
+  <title>touchfalls — websites, Telegram bots and apps</title>
+  <meta name="description" content="Explore 10 projects by touchfalls, try interactive demos and discuss a custom website, Telegram bot or Minecraft plugin.">
+  <link rel="canonical" href="https://curlz.xyz/en/">
+  <link rel="alternate" hreflang="ru" href="https://curlz.xyz/">
+  <link rel="alternate" hreflang="en" href="https://curlz.xyz/en/">
+  <link rel="alternate" hreflang="x-default" href="https://curlz.xyz/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="touchfalls">
+  <meta property="og:title" content="touchfalls — websites, Telegram bots and apps">
+  <meta property="og:description" content="Explore 10 projects by touchfalls, try interactive demos and discuss a custom website, Telegram bot or Minecraft plugin.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://curlz.xyz/en/">
+  <meta property="og:image" content="https://curlz.xyz/og/en-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="touchfalls — websites, Telegram bots and apps">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" href="/Onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://curlz.xyz/#author","name":"touchfalls","url":"https://curlz.xyz/","sameAs":["https://github.com/touchfalls","https://t.me/zqape","https://kwork.ru/user/touchfalls"]},{"@type":"WebSite","@id":"https://curlz.xyz/#website","name":"touchfalls","url":"https://curlz.xyz/","inLanguage":["ru","en"],"author":{"@id":"https://curlz.xyz/#author"}}]}</script>
+  <script>{
+    const old = new URLSearchParams(location.search);
+    if (old.has('project') || old.has('lang')) {
+      const paths = {"clean-cut":"clean-cut","habits":"habits","cleaner":"photo-cleaner","wishlist":"wishlist","curly":"curly","authsecured":"authsecured","translator":"translator","cv":"cv","film-finder":"film-finder","modwarden":"modwarden"};
+      const project = old.get('project');
+      const en = old.has('lang') ? old.get('lang') === 'en' : true;
+      const next = new URL(en ? '/en/' : '/',location.origin);
+      if (Object.hasOwn(paths,project)) next.pathname += 'projects/'+paths[project]+'/';
+      old.delete('lang');
+      old.delete('project');
+      next.search = old.toString();
+      next.hash = location.hash;
+      location.replace(next);
+    }
+  }</script>
+  
+  
+  <script defer src="/site.js"></script>
+</head>
+<body data-project="">
+  <header class="wrap">
+    <a class="logo" href="/en/" aria-label="touchfalls"><img src="/mark.svg" width="44" height="44" alt=""></a>
+    <nav>
+      <a href="/en/#projects">Projects</a>
+      <a href="/en/#services">Services</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+    </nav>
+    <div class="language">
+      <a lang="ru" href="/" aria-current="false">RU</a>
+      <span>/</span>
+      <a lang="en" href="/en/" aria-current="true">EN</a>
+    </div>
+    <button class="contact" popovertarget="contacts">Get in touch <svg class="arrow down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></button>
+    <div id="contacts" popover>
+  <a href="mailto:ellahwood.portly854@aleeas.com">Email me <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+  </header>
+  <main>
+    <section class="intro wrap">
+      <div>
+        <h1>touchfalls</h1>
+        <p>I build websites, Telegram bots and apps.</p>
+        <a class="jump" href="#projects">All projects <svg class="arrow down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+      </div>
+      <canvas id="orbit" width="1200" height="800" aria-hidden="true"></canvas>
+    </section>
+    <section class="showcase" aria-labelledby="selected">
+      <div class="wrap bar">
+        <h2 id="selected">Selected work</h2>
+        <div class="controls">
+          <button type="button" id="prev" aria-label="Previous project"><svg class="arrow left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></button>
+          <div class="meter">
+            <output id="number">01</output>
+            <input id="position" aria-label="Project number" type="range" min="1" max="6" value="1">
+            <span>06</span>
+          </div>
+          <button type="button" id="next" aria-label="Next project"><svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></button>
+        </div>
+      </div>
+      <div class="stage">
+        
+          <a class="slide clean-cut center" style="--pos:0" href="/en/projects/clean-cut/" draggable="false">
+            <div class="poster">
+              <h3>Clean Cut</h3><svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg>
+              <img class="print" src="/clean-cut.webp" loading="eager" alt="" width="720" height="724" draggable="false">
+              <span>Extension</span>
+            </div>
+          </a>
+          <a class="slide habits " style="--pos:1" href="/en/projects/habits/" draggable="false">
+            <div class="poster">
+              <h3>Habits</h3><svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg>
+              <img class="print" src="/habits.webp" loading="eager" alt="" width="720" height="724" draggable="false">
+              <span>Telegram bot + Website</span>
+            </div>
+          </a>
+          <a class="slide cleaner distant" style="--pos:2" href="/en/projects/photo-cleaner/" draggable="false">
+            <div class="poster">
+              <h3>Photo Cleaner</h3><svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg>
+              <img class="print" src="/cleaner.webp" loading="lazy" alt="" width="720" height="724" draggable="false">
+              <span>Website</span>
+            </div>
+          </a>
+          <a class="slide wishlist distant" style="--pos:3" href="/en/projects/wishlist/" draggable="false">
+            <div class="poster">
+              <h3>Wishlist</h3><svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg>
+              <img class="print" src="/wishlist.webp" loading="lazy" alt="" width="720" height="724" draggable="false">
+              <span>Telegram bot</span>
+            </div>
+          </a>
+          <a class="slide curly distant" style="--pos:4" href="/en/projects/curly/" draggable="false">
+            <div class="poster">
+              <h3>curly</h3><svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg>
+              <img class="print" src="/curly.webp" loading="lazy" alt="" width="720" height="724" draggable="false">
+              <span>Website</span>
+            </div>
+          </a>
+          <a class="slide authsecured " style="--pos:-1" href="/en/projects/authsecured/" draggable="false">
+            <div class="poster">
+              <h3>AuthSecured</h3><svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg>
+              <img class="print" src="/authsecured.webp" loading="eager" alt="" width="720" height="724" draggable="false">
+              <span>Minecraft</span>
+            </div>
+          </a>
+      </div>
+    </section>
+    <section id="projects" class="wrap catalogue">
+      <div class="bar">
+        <h2>All projects</h2>
+        <div class="filters"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="site" aria-pressed="false">Websites</button><button type="button" data-filter="bot" aria-pressed="false">Bots</button><button type="button" data-filter="utility" aria-pressed="false">Utilities</button><button type="button" data-filter="extension" aria-pressed="false">Extensions</button><button type="button" data-filter="minecraft" aria-pressed="false">Minecraft</button></div>
+      </div>
+      <div class="entries">
+        <article class="entry clean-cut" data-tags="extension">
+          <a href="/en/projects/clean-cut/"><div class="thumb"><img class="print" src="/clean-cut.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>Clean Cut <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>An Adobe Premiere Pro panel that cuts silence while keeping video and audio in sync.</p>
+          <div class="links"><a href="https://github.com/touchfalls/clean-cut">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry habits" data-tags="bot site">
+          <a href="/en/projects/habits/"><div class="thumb"><img class="print" src="/habits.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>Habits <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>A Telegram habit tracker with reminders and a monthly activity map.</p>
+          <div class="links"><a href="https://t.me/cstatisticsapp?start=landing">Open bot <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a><a href="https://psyspacez.github.io/landing-statistics-bot/">Website <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry cleaner" data-tags="site">
+          <a href="/en/projects/photo-cleaner/"><div class="thumb"><img class="print" src="/cleaner.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>Photo Cleaner <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>A landing page and guide for a tool that removes old Telegram profile photos by date.</p>
+          <div class="links"><a href="https://psyspacez.github.io/landing-photos-deleter/">Website <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a><a href="https://psyspacez.github.io/landing-photos-deleter/install/">Guide <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a><a href="https://github.com/touchfalls/telegram-photos-deleter">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry wishlist" data-tags="bot">
+          <a href="/en/projects/wishlist/"><div class="thumb"><img class="print" src="/wishlist.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>Wishlist <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>A Telegram bot for wishlists, birthday reminders and gift reservations.</p>
+          <div class="links"><a href="https://t.me/allmywishesbot">Open bot <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry curly" data-tags="site">
+          <a href="/en/projects/curly/"><div class="thumb"><img class="print" src="/curly.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>curly <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>Short and single-use links you can create without signing up.</p>
+          <div class="links"><a href="https://go.curlz.xyz">Visit site <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a><a href="https://github.com/touchfalls/shorten-url">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry authsecured" data-tags="minecraft">
+          <a href="/en/projects/authsecured/"><div class="thumb"><img class="print" src="/authsecured.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>AuthSecured <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>Minecraft server authentication available as a plugin or a Fabric mod.</p>
+          <div class="links"><a href="https://github.com/touchfalls/AuthSecured/releases">Releases <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a><a href="https://github.com/touchfalls/AuthSecured">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry translator" data-tags="extension">
+          <a href="/en/projects/translator/"><div class="thumb"><img class="print" src="/translator.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>Translator <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>A browser extension that translates selections, full pages and messages as you type.</p>
+          <div class="links"><a href="https://github.com/touchfalls/translator">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry cv" data-tags="utility">
+          <a href="/en/projects/cv/"><div class="thumb"><img class="print" src="/cv.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>cv <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>A macOS command-line tool to convert photos, compress videos and trim clips.</p>
+          <div class="links"><a href="https://github.com/touchfalls/cv">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry film-finder" data-tags="utility">
+          <a href="/en/projects/film-finder/"><div class="thumb"><img class="print" src="/film-finder.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>Film Finder <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>Search TMDB from the terminal and see the rating, synopsis and cast from Letterboxd.</p>
+          <div class="links"><a href="https://github.com/touchfalls/film-finder">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+        <article class="entry modwarden" data-tags="minecraft">
+          <a href="/en/projects/modwarden/"><div class="thumb"><img class="print" src="/modwarden.webp" loading="lazy" alt="" width="720" height="724" draggable="false"></div><h3>ModWarden <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></h3></a>
+          <p>A Fabric mod that checks players’ mods against server rules and explains rejected connections in their game language.</p>
+          <div class="links"><a href="https://github.com/touchfalls/modwarden">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </article>
+      </div>
+    </section><section id="services" class="wrap services">
+    <h2>Services</h2>
+    <a href="/en/services/telegram-bots/">Telegram bot development <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a><a href="/en/services/websites/">Website and landing page development <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a><a href="/en/services/minecraft-plugins/">Minecraft plugin development <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  </section></main>
+  <footer id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p>I’m touchfalls. I build Telegram bots, websites and tools for everyday tasks.</p>
+      <div>
+  <a href="mailto:ellahwood.portly854@aleeas.com">Email me <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a> <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+    </div>
+  </footer>
+</body>
+</html>
