@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self'; font-src 'self'; img-src 'self' https://mc-heads.net; connect-src 'self' https://challenges.cloudflare.com https://shoutbox.curlz.xyz https://api.mcstatus.io https://discord.com; frame-src https://challenges.cloudflare.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7ec">
+  <title>seven-eleven — приватный Minecraft-сервер</title>
+  <meta name="description" content="Приватный Minecraft-сервер для друзей и друзей их друзей. Статус, правила и заявка на вайтлист.">
+  <link rel="canonical" href="https://curlz.xyz/srv-info/">
+  <link rel="alternate" hreflang="ru" href="https://curlz.xyz/srv-info/">
+  <link rel="alternate" hreflang="en" href="https://curlz.xyz/en/srv-info/">
+  <link rel="alternate" hreflang="x-default" href="https://curlz.xyz/srv-info/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="touchfalls">
+  <meta property="og:title" content="seven-eleven — приватный Minecraft-сервер">
+  <meta property="og:description" content="Приватный Minecraft-сервер для друзей и друзей их друзей. Статус, правила и заявка на вайтлист.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://curlz.xyz/srv-info/">
+  <meta property="og:image" content="https://curlz.xyz/og/ru-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="touchfalls">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/mark.svg?v=2">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=2">
+  <link rel="shortcut icon" href="/favicon.ico?v=2">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="preload" href="/Onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://curlz.xyz/#author","name":"touchfalls","url":"https://curlz.xyz/","sameAs":["https://github.com/touchfalls","https://t.me/zqape","https://kwork.ru/user/touchfalls"]},{"@type":"WebSite","@id":"https://curlz.xyz/#website","name":"touchfalls","url":"https://curlz.xyz/","inLanguage":["ru","en"],"author":{"@id":"https://curlz.xyz/#author"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"touchfalls","item":"https://curlz.xyz/"},{"@type":"ListItem","position":2,"name":"seven-eleven","item":"https://curlz.xyz/srv-info/"}]}]}</script>
+  <script type="module" src="/srv-info/app.js"></script>
+</head>
+<body data-project="">
+  <header class="wrap">
+    <a class="logo" href="/" aria-label="touchfalls"><img src="/mark.svg" width="44" height="44" alt=""></a>
+    <nav>
+      <a href="/#projects">Проекты</a>
+      <a href="/#services">Услуги</a>
+      <a href="#about">Обо мне</a>
+      <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+    </nav>
+    <div class="language">
+      <a lang="ru" href="/srv-info/" aria-current="true">RU</a>
+      <span>/</span>
+      <a lang="en" href="/en/srv-info/" aria-current="false">EN</a>
+    </div>
+    <button class="contact" popovertarget="contacts">Связаться <svg class="arrow down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></button>
+    <div id="contacts" popover>
+  <a href="mailto:ellahwood.portly854@aleeas.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+  </header>
+  <main><article class="wrap case server">
+    <div class="case-head">
+      <div>
+        <h1>seven-eleven</h1>
+        <p>Приватный Minecraft-сервер для друзей и друзей их друзей.</p>
+      </div>
+      <section class="server-address" aria-labelledby="server-address-title">
+        <h2 id="server-address-title">Адрес сервера</h2>
+        <code id="server-address">play.curlz.xyz</code>
+        <button class="server-copy" id="ip-copy" type="button" hidden>Скопировать адрес</button>
+        <p id="copy-status" role="status"></p>
+        <div id="mc-status" role="status"></div>
+        <ul class="server-players" id="mc-players" aria-label="Игроки онлайн" hidden></ul>
+        <noscript><p>Включите JavaScript, чтобы узнать статус сервера.</p></noscript>
+      </section>
+    </div>
+    <div class="case-body">
+      <section aria-labelledby="apply-title">
+        <h2 id="apply-title">Заявка на вайтлист</h2>
+        <p>Администратор получит заявку в Telegram.</p>
+        <form id="ap-form" method="post">
+          <fieldset>
+            <label for="ap-nick">Ник в Minecraft</label>
+            <input id="ap-nick" name="nick" minlength="3" maxlength="16" pattern="[A-Za-z0-9_]{3,16}" autocomplete="off" required>
+            <label for="ap-contact">Telegram или Discord</label>
+            <input id="ap-contact" name="contact" maxlength="100" autocomplete="off" required>
+            <label for="ap-age">Возраст (необязательно)</label>
+            <input id="ap-age" name="age" type="number" min="6" max="99">
+            <label for="ap-ideas">Пара слов о себе (необязательно)</label>
+            <textarea id="ap-ideas" name="ideas" maxlength="500" rows="3"></textarea>
+          </fieldset>
+          <p>Отправляя заявку, вы соглашаетесь с <a href="#server-rules">правилами сервера</a>.</p>
+          <p>Контакт, возраст и текст заявки удаляются из базы через 90 дней после решения.</p>
+          <div id="ap-captcha"></div>
+          <button class="contact" id="ap-submit" type="submit" disabled>Отправить заявку</button>
+        </form>
+        <p id="ap-status" role="status"></p>
+        <noscript><p>Включите JavaScript, чтобы отправить форму.</p></noscript>
+        <div class="links"><a href="https://t.me/zqape">Подать заявку через Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+      </section>
+      <aside>
+        <section id="server-rules" tabindex="-1" aria-labelledby="rules-title">
+          <h2 id="rules-title">Правила сервера</h2>
+          <ol>
+            <li>Не ломайте чужие постройки и не забирайте чужие вещи.</li>
+            <li>Играйте без читов, x-ray и использования багов.</li>
+            <li>Уважайте других игроков. Избегайте оскорблений и спама в чате.</li>
+            <li>Спросите разрешения, прежде чем строить рядом с чужой базой.</li>
+            <li>Решения администратора можно обжаловать.</li>
+          </ol>
+        </section>
+        <section aria-labelledby="discord-title">
+          <h2 id="discord-title">Discord</h2>
+          <p id="discord-counts" hidden></p>
+          <div class="links"><a href="https://discord.gg/XJTZtrzbRh">Открыть Discord <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+        </section>
+      </aside>
+    </div>
+  </article></main>
+  <footer id="about">
+    <div class="wrap">
+      <h2>Обо мне</h2>
+      <p>Я touchfalls. Разрабатываю ботов для Telegram, делаю сайты и пишу утилиты для повседневных задач.</p>
+      <div>
+  <a href="mailto:ellahwood.portly854@aleeas.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a> <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+      <a href="/srv-info/">Minecraft-сервер <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
+    </div>
+  </footer>
+</body>
+</html>
