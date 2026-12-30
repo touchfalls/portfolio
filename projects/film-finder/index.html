@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf7ec">
+  <meta name="theme-color" content="#f6f6f4">
   <title>Film Finder — поиск фильмов через TMDB и Letterboxd в терминале | touchfalls</title>
   <meta name="description" content="Поиск фильмов в терминале через TMDB с рейтингом, описанием и актёрским составом из Letterboxd.">
   <link rel="canonical" href="https://curlz.xyz/projects/film-finder/">
@@ -21,76 +21,119 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Film Finder — поиск фильмов через TMDB и Letterboxd в терминале | touchfalls">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="/mark.svg?v=2">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=2">
-  <link rel="shortcut icon" href="/favicon.ico?v=2">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=3">
+  <link rel="shortcut icon" href="/favicon.ico?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
   <link rel="preload" href="/Onest.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://curlz.xyz/#author","name":"touchfalls","url":"https://curlz.xyz/","sameAs":["https://github.com/touchfalls","https://t.me/zqape","https://kwork.ru/user/touchfalls"]},{"@type":"WebSite","@id":"https://curlz.xyz/#website","name":"touchfalls","url":"https://curlz.xyz/","inLanguage":["ru","en"],"author":{"@id":"https://curlz.xyz/#author"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"touchfalls","item":"https://curlz.xyz/"},{"@type":"ListItem","position":2,"name":"Film Finder","item":"https://curlz.xyz/projects/film-finder/"}]},{"@type":"SoftwareApplication","name":"Film Finder","url":"https://curlz.xyz/projects/film-finder/","description":"Поиск фильмов в терминале через TMDB с рейтингом, описанием и актёрским составом из Letterboxd.","operatingSystem":"macOS, Linux","author":{"@id":"https://curlz.xyz/#author"},"image":"https://curlz.xyz/og/ru-film-finder.jpg"}]}</script>
   <script defer src="/site.js"></script>
 </head>
 <body data-project="film-finder">
-  <header class="wrap">
-    <a class="logo" href="/" aria-label="touchfalls"><img src="/mark.svg" width="44" height="44" alt=""></a>
-    <nav>
-      <a href="/#projects">Проекты</a>
-      <a href="/#services">Услуги</a>
-      <a href="#about">Обо мне</a>
-      <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-    </nav>
-    <div class="language">
-      <a lang="ru" href="/projects/film-finder/" aria-current="true">RU</a>
-      <span>/</span>
-      <a lang="en" href="/en/projects/film-finder/" aria-current="false">EN</a>
-    </div>
-    <button class="contact" popovertarget="contacts">Связаться <svg class="arrow down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></button>
-    <div id="contacts" popover>
-  <a href="mailto:ellahwood.portly854@aleeas.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
-  </header>
-  <main><article class="wrap case film-finder">
-    <a class="back" href="/#projects"><svg class="arrow left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg> Все проекты</a>
-    <div class="case-head">
-      <div>
-        <span>Утилита</span>
-        <h1>Film Finder</h1>
-        <p>Поиск фильмов в терминале через TMDB с рейтингом, описанием и актёрским составом из Letterboxd.</p>
-        <div class="links">
-          
-          <a href="https://github.com/touchfalls/film-finder">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+      <header class="column site-header">
+        <a class="logo" href="/" aria-label="touchfalls">
+          <img src="/logo.png" width="32" height="32" alt="">
+        </a>
+        <nav aria-label="Навигация">
+          <a href="/#projects">Проекты</a>
+          <a href="/#services">Услуги</a>
+          <a href="#about">Обо мне</a>
+        </nav>
+        <div class="header-right">
+          <div class="language">
+            <a lang="ru" href="/projects/film-finder/" aria-current="true">RU</a>
+            <span>/</span>
+            <a lang="en" href="/en/projects/film-finder/" aria-current="false">EN</a>
+          </div>
+          <button type="button" class="contact-trigger" popovertarget="contacts">Связаться</button>
+        </div>
+        <div id="contacts" popover>
+    <a href="mailto:cirepo@icloud.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a></div>
+      </header>
+      <main><article class="column case film-finder">
+      <a class="back" href="/#projects"><svg class="arrow left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg> Все проекты</a>
+      <div class="case-head">
+        <div class="case-visual"><div class="cart-hero film-finder" aria-hidden="true"><div class="cart-3d">
+      <span class="cart-body">
+        <span class="cart-face cart-front">
+          <span class="cart-ribs" aria-hidden="true"></span>
+          <span class="cart-label">
+            <span class="cart-label-top">
+              <span class="cart-label-title">Film Finder</span>
+              <span class="cart-label-code">macOS, Linux</span>
+            </span>
+            <span class="cart-label-art"><img class="print" src="/film-finder.webp" loading="eager" alt="" width="720" height="724" draggable="false"></span>
+            <span class="cart-label-foot">
+              <span>TMDB</span>
+            </span>
+          </span>
+          <span class="cart-pins" aria-hidden="true"></span>
+        </span>
+        <span class="cart-face cart-back" aria-hidden="true"></span>
+        <span class="cart-face cart-spine" aria-hidden="true">
+          <span class="cart-spine-grip"></span>
+          <span class="cart-spine-stripe"></span>
+          <span class="cart-spine-notch"></span>
+        </span>
+        <span class="cart-face cart-right" aria-hidden="true"></span>
+        <span class="cart-face cart-top" aria-hidden="true"></span>
+        <span class="cart-face cart-bottom" aria-hidden="true"></span>
+      </span>
+      <span class="cart-shadow" aria-hidden="true"></span></div></div></div>
+        <div class="case-intro">
+          <span class="case-kicker">Утилита</span>
+          <h1>Film Finder</h1>
+          <p>Поиск фильмов в терминале через TMDB с рейтингом, описанием и актёрским составом из Letterboxd.</p>
+          <div class="links">
+            <a href="https://github.com/touchfalls/film-finder">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+          </div>
         </div>
       </div>
-      <div class="thumb"><img class="print" src="/film-finder.webp" loading="eager" alt="" width="720" height="724" draggable="false"></div>
-    </div>
-    <div class="case-body">
-      <div><h2>О проекте</h2><p>Я хотел по нескольким словам из названия находить фильм и сразу видеть актёров и их роли. Film Finder ищет совпадения через TMDB, а подробности получает со страницы Letterboxd.</p><p>Если названия совпадают, можно выбрать фильм по году. Результаты поиска хранятся в локальном кеше час, а карточка фильма — сутки.</p></div>
-      <aside class="demo"><small>Пример</small><pre>film-finder -n 3 matrix
+      <div class="case-body">
+        <div class="case-prose">
+          <h2>О проекте</h2>
+          <p>Я хотел по нескольким словам из названия находить фильм и сразу видеть актёров и их роли. Film Finder ищет совпадения через TMDB, а подробности получает со страницы Letterboxd.</p>
+          <p>Если названия совпадают, можно выбрать фильм по году. Результаты поиска хранятся в локальном кеше час, а карточка фильма — сутки.</p>
+        </div>
+        <aside class="demo"><small>Пример</small><pre>film-finder -n 3 matrix
 1) The Matrix (1999)
 2) The Matrix Reloaded (2003)</pre></aside>
-    </div>
-    <section class="guide">
-    <div><h2>Как начать</h2><p>Установите команду через go install github.com/touchfalls/film-finder@latest. Задайте TMDB_API_KEY в окружении и укажите название фильма после film-finder.</p>
-      <p class="tech">Go · TMDB API · Letterboxd</p>
-      <details><summary>Как ограничить список актёров?</summary><p>Передайте число после -n. Например, -n 3 оставит первые три роли.</p></details>
-      <div class="links"><a href="/projects/cv/">Похожий проект · cv <svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
       </div>
-    </div>
-    
-  </section>
-    <a class="forward" href="/projects/modwarden/"><span>Следующий проект</span> ModWarden <svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  </article></main>
-  <footer id="about">
-    <div class="wrap">
-      <h2>Обо мне</h2>
-      <p>Я touchfalls. Разрабатываю ботов для Telegram, делаю сайты и пишу утилиты для повседневных задач.</p>
+      <section class="guide">
       <div>
-  <a href="mailto:ellahwood.portly854@aleeas.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a> <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-      <a href="/srv-info/">Minecraft-сервер <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
-    </div>
-  </footer>
+        <h2>Как начать</h2>
+        <p>Установите команду через go install github.com/touchfalls/film-finder@latest. Задайте TMDB_API_KEY в окружении и укажите название фильма после film-finder.</p>
+        <p class="tech">Go, TMDB API, Letterboxd</p>
+        <details><summary>Как ограничить список актёров?</summary><p>Передайте число после -n. Например, -n 3 оставит первые три роли.</p></details>
+        <div class="links">
+          <a href="/projects/cv/">Похожий проект: cv</a>
+          
+        </div>
+      </div>
+      
+    </section>
+      <a class="forward" href="/projects/modwarden/">
+        <span>Следующий проект</span>
+        <strong>ModWarden <svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></strong>
+      </a>
+    </article></main>
+      <footer id="about" class="site-footer">
+        <div class="column">
+          <div class="footer-copy">
+            <h2>Обо мне</h2>
+            <p>Разрабатываю ботов для Telegram, делаю минималистичные сайты и пишу утилиты для повседневных задач.</p>
+          </div>
+          <div class="footer-links">
+            
+    <a href="mailto:cirepo@icloud.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+            <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+            <a href="/srv-info/">Minecraft-сервер</a>
+          </div>
+        </div>
+      </footer>
 </body>
 </html>
