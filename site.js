@@ -49,14 +49,16 @@ function setupRack() {
     }
   }
 
-  function closeCartridge() {
+  function closeCartridge(restoreFocus = false) {
     const selected = items[activeIndex];
     activeIndex = null;
     viewport.dataset.mode = 'shelf';
     items.forEach(item => { item.inert = false; });
     sheet.hidden = true;
     captionTitle.textContent = '';
-    selected.querySelector('a').focus({ preventScroll: true });
+    const link = selected.querySelector('a');
+    if (restoreFocus) link.focus({ preventScroll: true });
+    else if (document.activeElement === link) link.blur();
   }
 
   function step(dir) {
@@ -108,7 +110,7 @@ function setupRack() {
   document.getElementById('projects').addEventListener('keydown', event => {
     if (event.key === 'Escape' && activeIndex !== null) {
       event.preventDefault();
-      closeCartridge();
+      closeCartridge(true);
     } else if (event.key === 'ArrowRight' && activeIndex !== null) {
       event.preventDefault();
       step(1);
