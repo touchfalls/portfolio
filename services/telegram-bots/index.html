@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf7ec">
+  <meta name="theme-color" content="#f6f6f4">
   <title>Разработка Telegram-ботов — touchfalls</title>
-  <meta name="description" content="Создаю Telegram-ботов на заказ. В примерах можно отметить привычку, посмотреть статистику и забронировать подарок в общем списке.">
+  <meta name="description" content="Создаю Telegram-ботов на заказ: сценарии в чате, мини-приложения, бронирование и напоминания.">
   <link rel="canonical" href="https://curlz.xyz/services/telegram-bots/">
   <link rel="alternate" hreflang="ru" href="https://curlz.xyz/services/telegram-bots/">
   <link rel="alternate" hreflang="en" href="https://curlz.xyz/en/services/telegram-bots/">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="touchfalls">
   <meta property="og:title" content="Разработка Telegram-ботов — touchfalls">
-  <meta property="og:description" content="Создаю Telegram-ботов на заказ. В примерах можно отметить привычку, посмотреть статистику и забронировать подарок в общем списке.">
+  <meta property="og:description" content="Создаю Telegram-ботов на заказ: сценарии в чате, мини-приложения, бронирование и напоминания.">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://curlz.xyz/services/telegram-bots/">
   <meta property="og:image" content="https://curlz.xyz/og/ru-telegram-bots.jpg">
@@ -21,57 +21,102 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Разработка Telegram-ботов — touchfalls">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="/mark.svg?v=2">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=2">
-  <link rel="shortcut icon" href="/favicon.ico?v=2">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=3">
+  <link rel="shortcut icon" href="/favicon.ico?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
   <link rel="preload" href="/Onest.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://curlz.xyz/#author","name":"touchfalls","url":"https://curlz.xyz/","sameAs":["https://github.com/touchfalls","https://t.me/zqape","https://kwork.ru/user/touchfalls"]},{"@type":"WebSite","@id":"https://curlz.xyz/#website","name":"touchfalls","url":"https://curlz.xyz/","inLanguage":["ru","en"],"author":{"@id":"https://curlz.xyz/#author"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"touchfalls","item":"https://curlz.xyz/"},{"@type":"ListItem","position":2,"name":"Разработка Telegram-ботов","item":"https://curlz.xyz/services/telegram-bots/"}]},{"@type":"Service","name":"Разработка Telegram-ботов","url":"https://curlz.xyz/services/telegram-bots/","description":"Создаю Telegram-ботов на заказ. В примерах можно отметить привычку, посмотреть статистику и забронировать подарок в общем списке.","provider":{"@id":"https://curlz.xyz/#author"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://curlz.xyz/#author","name":"touchfalls","url":"https://curlz.xyz/","sameAs":["https://github.com/touchfalls","https://t.me/zqape","https://kwork.ru/user/touchfalls"]},{"@type":"WebSite","@id":"https://curlz.xyz/#website","name":"touchfalls","url":"https://curlz.xyz/","inLanguage":["ru","en"],"author":{"@id":"https://curlz.xyz/#author"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"touchfalls","item":"https://curlz.xyz/"},{"@type":"ListItem","position":2,"name":"Разработка Telegram-ботов","item":"https://curlz.xyz/services/telegram-bots/"}]},{"@type":"Service","name":"Разработка Telegram-ботов","url":"https://curlz.xyz/services/telegram-bots/","description":"Создаю Telegram-ботов на заказ: сценарии в чате, мини-приложения, бронирование и напоминания.","provider":{"@id":"https://curlz.xyz/#author"}}]}</script>
   <script defer src="/site.js"></script>
 </head>
 <body data-project="">
-  <header class="wrap">
-    <a class="logo" href="/" aria-label="touchfalls"><img src="/mark.svg" width="44" height="44" alt=""></a>
-    <nav>
-      <a href="/#projects">Проекты</a>
-      <a href="/#services">Услуги</a>
-      <a href="#about">Обо мне</a>
-      <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-    </nav>
-    <div class="language">
-      <a lang="ru" href="/services/telegram-bots/" aria-current="true">RU</a>
-      <span>/</span>
-      <a lang="en" href="/en/services/telegram-bots/" aria-current="false">EN</a>
-    </div>
-    <button class="contact" popovertarget="contacts">Связаться <svg class="arrow down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></button>
-    <div id="contacts" popover>
-  <a href="mailto:ellahwood.portly854@aleeas.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
-  </header>
-  <main><article class="wrap case service habits">
-    <a class="back" href="/#services"><svg class="arrow left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg> Услуги</a>
-    <div class="case-head"><div><h1>Разработка Telegram-ботов</h1><p>Создаю Telegram-ботов на заказ. В примерах можно отметить привычку, посмотреть статистику и забронировать подарок в общем списке.</p>
-      <div class="links"><a class="contact" href="https://t.me/zqape">Обсудить в Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-      <a href="https://kwork.ru/user/touchfalls">Заказать на Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
-    </div><div class="thumb"><img class="print" src="/habits.webp" loading="eager" alt="" width="720" height="724" draggable="false"></div></div>
-    <div class="case-body"><div><h2>Чат или мини-приложение?</h2><p>Отметить привычку удобно одной кнопкой под сообщением. Для просмотра статистики за месяц или выбора подарка из списка нужен отдельный экран. Можно объединить оба сценария в одном боте.</p></div>
-      <div><h2>Как проходит работа</h2><p>Создание Telegram-бота начнём с примера диалога. Определим роли, команды и время уведомлений. Затем проверим прототип в Telegram и протестируем работу с данными и внешними сервисами.</p><p>Напишите, кто будет пользоваться ботом и какую задачу он должен решить.</p></div>
-    </div>
-    <section class="services"><h2>Примеры работ</h2>
-    <a href="/projects/habits/">Привычки <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a><a href="/projects/wishlist/">Вишлист <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></section>
-  </article></main>
-  <footer id="about">
-    <div class="wrap">
-      <h2>Обо мне</h2>
-      <p>Я touchfalls. Разрабатываю ботов для Telegram, делаю сайты и пишу утилиты для повседневных задач.</p>
-      <div>
-  <a href="mailto:ellahwood.portly854@aleeas.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a> <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-      <a href="/srv-info/">Minecraft-сервер <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
-    </div>
-  </footer>
+      <header class="column site-header">
+        <a class="logo" href="/" aria-label="touchfalls">
+          <img src="/logo.png" width="32" height="32" alt="">
+        </a>
+        <nav aria-label="Навигация">
+          <a href="/#projects">Проекты</a>
+          <a href="/#services">Услуги</a>
+          <a href="#about">Обо мне</a>
+        </nav>
+        <div class="header-right">
+          <div class="language">
+            <a lang="ru" href="/services/telegram-bots/" aria-current="true">RU</a>
+            <span>/</span>
+            <a lang="en" href="/en/services/telegram-bots/" aria-current="false">EN</a>
+          </div>
+          <button type="button" class="contact-trigger" popovertarget="contacts">Связаться</button>
+        </div>
+        <div id="contacts" popover>
+    <a href="mailto:cirepo@icloud.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a></div>
+      </header>
+      <main><article class="column case service wishlist">
+      <a class="back" href="/#services"><svg class="arrow left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg> Услуги</a>
+      <div class="case-head">
+        <div class="case-visual"><div class="cart-hero wishlist" aria-hidden="true"><div class="cart-3d">
+      <span class="cart-body">
+        <span class="cart-face cart-front">
+          <span class="cart-ribs" aria-hidden="true"></span>
+          <span class="cart-label">
+            <span class="cart-label-top">
+              <span class="cart-label-title">Вишлист</span>
+              <span class="cart-label-code">Telegram</span>
+            </span>
+            <span class="cart-label-art"><img class="print" src="/wishlist.webp" loading="eager" alt="" width="720" height="724" draggable="false"></span>
+            <span class="cart-label-foot">
+              <span>Telegram</span>
+            </span>
+          </span>
+          <span class="cart-pins" aria-hidden="true"></span>
+        </span>
+        <span class="cart-face cart-back" aria-hidden="true"></span>
+        <span class="cart-face cart-spine" aria-hidden="true">
+          <span class="cart-spine-grip"></span>
+          <span class="cart-spine-stripe"></span>
+          <span class="cart-spine-notch"></span>
+        </span>
+        <span class="cart-face cart-right" aria-hidden="true"></span>
+        <span class="cart-face cart-top" aria-hidden="true"></span>
+        <span class="cart-face cart-bottom" aria-hidden="true"></span>
+      </span>
+      <span class="cart-shadow" aria-hidden="true"></span></div></div></div>
+        <div class="case-intro">
+          <h1>Разработка Telegram-ботов</h1>
+          <p>Создаю Telegram-ботов на заказ: сценарии в чате, мини-приложения, бронирование и напоминания.</p>
+          <div class="links">
+            <a class="btn-primary" href="https://t.me/zqape">Обсудить в Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+            <a href="https://kwork.ru/user/touchfalls">Заказать на Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-prose"><h2>Чат или мини-приложение?</h2><p>Быстрые действия удобно делать кнопками прямо под сообщением. Для списков и настроек подходит отдельный экран мини-приложения. Можно объединить оба сценария в одном боте.</p></div>
+        <div class="case-prose"><h2>Как проходит работа</h2><p>Создание Telegram-бота начнём с примера диалога. Определим роли, команды и время уведомлений. Затем проверим прототип в Telegram и протестируем работу с данными и внешними сервисами.</p><p>Напишите, кто будет пользоваться ботом и какую задачу он должен решить.</p></div>
+      </div>
+      <section class="services">
+        <h2>Примеры работ</h2>
+        <div class="service-rows">
+          <a href="/projects/wishlist/"><span>Вишлист</span> <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </section>
+    </article></main>
+      <footer id="about" class="site-footer">
+        <div class="column">
+          <div class="footer-copy">
+            <h2>Обо мне</h2>
+            <p>Разрабатываю ботов для Telegram, делаю минималистичные сайты и пишу утилиты для повседневных задач.</p>
+          </div>
+          <div class="footer-links">
+            
+    <a href="mailto:cirepo@icloud.com">Написать на почту <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+            <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+            <a href="/srv-info/">Minecraft-сервер</a>
+          </div>
+        </div>
+      </footer>
 </body>
 </html>

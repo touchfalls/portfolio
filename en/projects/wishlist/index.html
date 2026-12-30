@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf7ec">
+  <meta name="theme-color" content="#f6f6f4">
   <title>Wishlist — Telegram wishlist bot for reserving gifts | touchfalls</title>
   <meta name="description" content="A Telegram bot for wishlists, birthday reminders and gift reservations.">
   <link rel="canonical" href="https://curlz.xyz/en/projects/wishlist/">
@@ -21,77 +21,117 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Wishlist — Telegram wishlist bot for reserving gifts | touchfalls">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="/mark.svg?v=2">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=2">
-  <link rel="shortcut icon" href="/favicon.ico?v=2">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=3">
+  <link rel="shortcut icon" href="/favicon.ico?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
   <link rel="preload" href="/Onest.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://curlz.xyz/#author","name":"touchfalls","url":"https://curlz.xyz/","sameAs":["https://github.com/touchfalls","https://t.me/zqape","https://kwork.ru/user/touchfalls"]},{"@type":"WebSite","@id":"https://curlz.xyz/#website","name":"touchfalls","url":"https://curlz.xyz/","inLanguage":["ru","en"],"author":{"@id":"https://curlz.xyz/#author"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"touchfalls","item":"https://curlz.xyz/en/"},{"@type":"ListItem","position":2,"name":"Wishlist","item":"https://curlz.xyz/en/projects/wishlist/"}]},{"@type":"SoftwareApplication","name":"Wishlist","url":"https://curlz.xyz/en/projects/wishlist/","description":"A Telegram bot for wishlists, birthday reminders and gift reservations.","operatingSystem":"Telegram","author":{"@id":"https://curlz.xyz/#author"},"image":"https://curlz.xyz/og/en-wishlist.jpg"}]}</script>
   <script defer src="/site.js"></script>
 </head>
 <body data-project="wishlist">
-  <header class="wrap">
-    <a class="logo" href="/en/" aria-label="touchfalls"><img src="/mark.svg" width="44" height="44" alt=""></a>
-    <nav>
-      <a href="/en/#projects">Projects</a>
-      <a href="/en/#services">Services</a>
-      <a href="#about">About</a>
-      <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-    </nav>
-    <div class="language">
-      <a lang="ru" href="/projects/wishlist/" aria-current="false">RU</a>
-      <span>/</span>
-      <a lang="en" href="/en/projects/wishlist/" aria-current="true">EN</a>
-    </div>
-    <button class="contact" popovertarget="contacts">Get in touch <svg class="arrow down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></button>
-    <div id="contacts" popover>
-  <a href="mailto:ellahwood.portly854@aleeas.com">Email me <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
-  </header>
-  <main><article class="wrap case wishlist">
-    <a class="back" href="/en/#projects"><svg class="arrow left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg> All projects</a>
-    <div class="case-head">
-      <div>
-        <span>Telegram bot</span>
-        <h1>Wishlist</h1>
-        <p>A Telegram bot for wishlists, birthday reminders and gift reservations.</p>
-        <div class="links">
-          
-          <a href="https://t.me/allmywishesbot">Open bot <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
+      <header class="column site-header">
+        <a class="logo" href="/en/" aria-label="touchfalls">
+          <img src="/logo.png" width="32" height="32" alt="">
+        </a>
+        <nav aria-label="Navigation">
+          <a href="/en/#projects">Projects</a>
+          <a href="/en/#services">Services</a>
+          <a href="#about">About</a>
+        </nav>
+        <div class="header-right">
+          <div class="language">
+            <a lang="ru" href="/projects/wishlist/" aria-current="false">RU</a>
+            <span>/</span>
+            <a lang="en" href="/en/projects/wishlist/" aria-current="true">EN</a>
+          </div>
+          <button type="button" class="contact-trigger" popovertarget="contacts">Contact</button>
+        </div>
+        <div id="contacts" popover>
+    <a href="mailto:cirepo@icloud.com">Email me <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a></div>
+      </header>
+      <main><article class="column case wishlist">
+      <a class="back" href="/en/#projects"><svg class="arrow left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg> All projects</a>
+      <div class="case-head">
+        <div class="case-visual"><div class="cart-hero wishlist" aria-hidden="true"><div class="cart-3d">
+      <span class="cart-body">
+        <span class="cart-face cart-front">
+          <span class="cart-ribs" aria-hidden="true"></span>
+          <span class="cart-label">
+            <span class="cart-label-top">
+              <span class="cart-label-title">Wishlist</span>
+              <span class="cart-label-code">Telegram</span>
+            </span>
+            <span class="cart-label-art"><img class="print" src="/wishlist.webp" loading="eager" alt="" width="720" height="724" draggable="false"></span>
+            <span class="cart-label-foot">
+              <span>Telegram</span>
+            </span>
+          </span>
+          <span class="cart-pins" aria-hidden="true"></span>
+        </span>
+        <span class="cart-face cart-back" aria-hidden="true"></span>
+        <span class="cart-face cart-spine" aria-hidden="true">
+          <span class="cart-spine-grip"></span>
+          <span class="cart-spine-stripe"></span>
+          <span class="cart-spine-notch"></span>
+        </span>
+        <span class="cart-face cart-right" aria-hidden="true"></span>
+        <span class="cart-face cart-top" aria-hidden="true"></span>
+        <span class="cart-face cart-bottom" aria-hidden="true"></span>
+      </span>
+      <span class="cart-shadow" aria-hidden="true"></span></div></div></div>
+        <div class="case-intro">
+          <span class="case-kicker">Telegram bot</span>
+          <h1>Wishlist</h1>
+          <p>A Telegram bot for wishlists, birthday reminders and gift reservations.</p>
+          <div class="links">
+            <a href="https://t.me/allmywishesbot">Open bot <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+          </div>
         </div>
       </div>
-      <div class="thumb"><img class="print" src="/wishlist.webp" loading="eager" alt="" width="720" height="724" draggable="false"></div>
-    </div>
-    <div class="case-body">
-      <div><h2>About the project</h2><p>When friends pick gifts from the same list, two people can easily buy the same thing. I built a bot that reminds you about birthdays and lets you reserve a gift in advance.</p><p>Once a friend reserves a gift, nobody else can claim it. The list owner still sees all their wishes and gets to keep the surprise.</p></div>
-      <aside id="demo" class="demo"><small>Interactive example</small><strong>Film camera</strong>
-      <p>Friends see · <output>Available</output></p>
-      <p>Owner sees · On the wishlist</p>
-      <button aria-pressed="false">Reserve gift</button></aside>
-    </div>
-    <section class="guide">
-    <div><h2>Getting started</h2><p>Start @allmywishesbot, add wishes and share the list with friends. Each person can pick an available gift and reserve it.</p>
-      <p class="tech">Telegram Mini Apps · Cloudflare Workers · D1</p>
-      <details><summary>Can the owner see reservations?</summary><p>The owner sees the original list. Friends can see which gifts are taken so they can avoid buying duplicates.</p></details>
-      <div class="links"><a href="/en/projects/habits/">Related project · Habits <svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-      <a href="/en/services/telegram-bots/">Telegram bot development <svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
-    </div>
-    
-  </section>
-    <a class="forward" href="/en/projects/curly/"><span>Next project</span> curly <svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  </article></main>
-  <footer id="about">
-    <div class="wrap">
-      <h2>About me</h2>
-      <p>I’m touchfalls. I build Telegram bots, websites and tools for everyday tasks.</p>
+      <div class="case-body">
+        <div class="case-prose">
+          <h2>About the project</h2>
+          <p>When friends pick gifts from the same list, two people can easily buy the same thing. I built a bot that reminds you about birthdays and lets you reserve a gift in advance.</p>
+          <p>Once a friend reserves a gift, nobody else can claim it. The list owner still sees all their wishes and gets to keep the surprise.</p>
+        </div>
+        
+      </div>
+      <section class="guide">
       <div>
-  <a href="mailto:ellahwood.portly854@aleeas.com">Email me <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-  <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a> <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a>
-      <a href="/en/srv-info/">Minecraft server <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17M12 4l8 8-8 8"/></svg></a></div>
-    </div>
-  </footer>
+        <h2>Getting started</h2>
+        <p>Start @allmywishesbot, add wishes and share the list with friends. Each person can pick an available gift and reserve it.</p>
+        <p class="tech">Telegram Mini Apps, Cloudflare Workers, D1</p>
+        <details><summary>Can the owner see reservations?</summary><p>The owner sees the original list. Friends can see which gifts are taken so they can avoid buying duplicates.</p></details>
+        <div class="links">
+          <a href="/en/projects/curly/">Related project: curly</a>
+          <a href="/en/services/telegram-bots/">Telegram bot development</a>
+        </div>
+      </div>
+      
+    </section>
+      <a class="forward" href="/en/projects/curly/">
+        <span>Next project</span>
+        <strong>curly <svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></strong>
+      </a>
+    </article></main>
+      <footer id="about" class="site-footer">
+        <div class="column">
+          <div class="footer-copy">
+            <h2>About</h2>
+            <p>I build Telegram bots, minimal websites and small tools for everyday tasks.</p>
+          </div>
+          <div class="footer-links">
+            
+    <a href="mailto:cirepo@icloud.com">Email me <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://t.me/zqape">Telegram <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+    <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+            <a href="https://github.com/touchfalls">GitHub <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
+            <a href="/en/srv-info/">Minecraft server</a>
+          </div>
+        </div>
+      </footer>
 </body>
 </html>
