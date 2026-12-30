@@ -75,23 +75,15 @@
     <a href="https://kwork.ru/user/touchfalls">Kwork <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a></div>
       </header>
       <main>
+      <div class="home-hero">
       <section class="intro column">
         <h1 class="intro-lead">Я <strong>touchfalls</strong>, разработчик. Делаю сайты, Telegram-ботов, плагины для Minecraft и небольшие утилиты.</h1>
       </section>
 
       <section id="projects" class="rack-section" aria-label="Все проекты">
-        <div class="column rack-head">
-          <div class="filters" role="group" aria-label="Фильтр по категориям">
-            <button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="site" aria-pressed="false">Сайты</button><button type="button" data-filter="bot" aria-pressed="false">Боты</button><button type="button" data-filter="utility" aria-pressed="false">Утилиты</button><button type="button" data-filter="extension" aria-pressed="false">Расширения</button><button type="button" data-filter="minecraft" aria-pressed="false">Minecraft</button>
-          </div>
-          <button type="button" class="rack-reset" id="rack-close" hidden>На полку</button>
-        </div>
-
-        <div class="rack-viewport" id="rack-viewport" data-mode="shelf">
-          <div class="rack-scroll" id="rack-scroll">
-            <div class="rack-stage" id="rack-stage">
-              
-      <article class="cart-item clean-cut" data-index="0" data-id="clean-cut" data-tags="extension">
+        <div class="rack-viewport arriving" id="rack-viewport" data-mode="shelf">
+          <div class="rack-stage" style="--count:9">
+            <article class="cart-item clean-cut" style="--i:0">
         <a class="cart-trigger" href="/projects/clean-cut/" draggable="false" aria-label="Clean Cut — Расширение">
           <span class="cart-3d">
       <span class="cart-body">
@@ -123,7 +115,7 @@
           <span class="cart-fallback"><strong>Clean Cut</strong><span>Расширение</span></span>
         </a>
       </article>
-      <article class="cart-item afterhours" data-index="1" data-id="afterhours" data-tags="site">
+      <article class="cart-item afterhours" style="--i:1">
         <a class="cart-trigger" href="/projects/afterhours/" draggable="false" aria-label="AFTERHOURS. — Сайт">
           <span class="cart-3d">
       <span class="cart-body">
@@ -155,7 +147,7 @@
           <span class="cart-fallback"><strong>AFTERHOURS.</strong><span>Сайт</span></span>
         </a>
       </article>
-      <article class="cart-item cleaner" data-index="2" data-id="cleaner" data-tags="site">
+      <article class="cart-item cleaner" style="--i:2">
         <a class="cart-trigger" href="/projects/photo-cleaner/" draggable="false" aria-label="Photo Cleaner — Сайт">
           <span class="cart-3d">
       <span class="cart-body">
@@ -187,7 +179,7 @@
           <span class="cart-fallback"><strong>Photo Cleaner</strong><span>Сайт</span></span>
         </a>
       </article>
-      <article class="cart-item wishlist" data-index="3" data-id="wishlist" data-tags="bot">
+      <article class="cart-item wishlist" style="--i:3">
         <a class="cart-trigger" href="/projects/wishlist/" draggable="false" aria-label="Вишлист — Telegram-бот">
           <span class="cart-3d">
       <span class="cart-body">
@@ -219,7 +211,7 @@
           <span class="cart-fallback"><strong>Вишлист</strong><span>Telegram-бот</span></span>
         </a>
       </article>
-      <article class="cart-item curly" data-index="4" data-id="curly" data-tags="site">
+      <article class="cart-item curly" style="--i:4">
         <a class="cart-trigger" href="/projects/curly/" draggable="false" aria-label="curly — Сайт">
           <span class="cart-3d">
       <span class="cart-body">
@@ -251,7 +243,7 @@
           <span class="cart-fallback"><strong>curly</strong><span>Сайт</span></span>
         </a>
       </article>
-      <article class="cart-item authsecured" data-index="5" data-id="authsecured" data-tags="minecraft">
+      <article class="cart-item authsecured" style="--i:5">
         <a class="cart-trigger" href="/projects/authsecured/" draggable="false" aria-label="AuthSecured — Minecraft">
           <span class="cart-3d">
       <span class="cart-body">
@@ -283,7 +275,7 @@
           <span class="cart-fallback"><strong>AuthSecured</strong><span>Minecraft</span></span>
         </a>
       </article>
-      <article class="cart-item cv" data-index="6" data-id="cv" data-tags="utility">
+      <article class="cart-item cv" style="--i:6">
         <a class="cart-trigger" href="/projects/cv/" draggable="false" aria-label="cv — Утилита">
           <span class="cart-3d">
       <span class="cart-body">
@@ -315,7 +307,7 @@
           <span class="cart-fallback"><strong>cv</strong><span>Утилита</span></span>
         </a>
       </article>
-      <article class="cart-item film-finder" data-index="7" data-id="film-finder" data-tags="utility">
+      <article class="cart-item film-finder" style="--i:7">
         <a class="cart-trigger" href="/projects/film-finder/" draggable="false" aria-label="Film Finder — Утилита">
           <span class="cart-3d">
       <span class="cart-body">
@@ -347,7 +339,7 @@
           <span class="cart-fallback"><strong>Film Finder</strong><span>Утилита</span></span>
         </a>
       </article>
-      <article class="cart-item modwarden" data-index="8" data-id="modwarden" data-tags="minecraft">
+      <article class="cart-item modwarden" style="--i:8">
         <a class="cart-trigger" href="/projects/modwarden/" draggable="false" aria-label="ModWarden — Minecraft">
           <span class="cart-3d">
       <span class="cart-body">
@@ -379,37 +371,19 @@
           <span class="cart-fallback"><strong>ModWarden</strong><span>Minecraft</span></span>
         </a>
       </article>
-            </div>
-          </div>
-
-          <div class="rack-caption" id="rack-caption" aria-live="polite">
-            <strong id="rack-title"></strong>
-            <span id="rack-meta"></span>
-          </div>
-
-          <div class="rack-controls" id="rack-controls" hidden>
-            <button type="button" id="prev" aria-label="Предыдущий проект"><svg class="arrow left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></button>
-            <output id="number" class="rack-counter">1 / 9</output>
-            <button type="button" id="next" aria-label="Следующий проект"><svg class="arrow right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></button>
           </div>
         </div>
-
-        <div class="column">
-          <div class="project-sheet" id="project-sheet" hidden>
-            <p class="sheet-summary" id="sheet-summary"></p>
-            <p class="sheet-story" id="sheet-story"></p>
-            <p class="sheet-tech" id="sheet-tech"></p>
-            <div class="sheet-actions">
-              <a class="btn-primary" id="sheet-open" href="/projects/clean-cut/">
-                <span id="sheet-open-label">Открыть проект</span>
-              </a>
-              <div class="links" id="sheet-links"></div>
-            </div>
+        <div class="project-sheet" id="project-sheet" hidden>
+          <h2 id="rack-title" aria-live="polite"></h2>
+          <p id="sheet-subject"></p>
+          <p class="sheet-tech" id="sheet-tech"></p>
+          <div class="sheet-actions" id="sheet-links">
+            <a class="btn-primary" id="sheet-open" href="/projects/clean-cut/">Открыть проект</a>
           </div>
         </div>
-
-        <script type="application/json" id="projects-data">[{"id":"clean-cut","index":0,"title":"Clean Cut","type":"Расширение","tech":"Premiere Pro, CEP, JavaScript, FFmpeg","summary":"Панель для Adobe Premiere Pro помогает удалить паузы в видео и сохранить синхронность звука на нескольких дорожках.","story":"Я записывал игры с друзьями на три дорожки: микрофон, голоса из Discord и звук игры. Вручную искать моменты, когда все замолчали, приходилось в каждой записи. Так появился Clean Cut.","url":"/projects/clean-cut/","links":[["GitHub","https://github.com/touchfalls/clean-cut"]]},{"id":"afterhours","index":1,"title":"AFTERHOURS.","type":"Сайт","tech":"Next.js, React, TypeScript, GitHub Pages","summary":"Концепт-сайт закрытого лондонского клуба для фаундеров, предпринимателей и инвесторов.","story":"Я собрал концепт-сайт для закрытого клуба AFTERHOURS. У него тёплая журнальная вёрстка, бордовые акценты, аккордеоны с условиями членства и FAQ, переключаемый календарь встреч, форма заявки и раздел блога со статьями.","url":"/projects/afterhours/","links":[["Открыть сайт","https://psyspacez.github.io/afterhours-portfolio/"]]},{"id":"cleaner","index":2,"title":"Photo Cleaner","type":"Сайт","tech":"Go, Telegram API, HTML, CSS","summary":"Лендинг и руководство для утилиты, которая удаляет старые аватарки в Telegram по дате.","story":"Перед удалением фотографий важно понимать, какие из них останутся в профиле. На первом экране Telegram Profile Photo Cleaner я показал историю аватарок на шкале времени. Выбранная дата делит снимки на две группы.","url":"/projects/photo-cleaner/","links":[["Лендинг","https://psyspacez.github.io/landing-photos-deleter/"],["Руководство","https://psyspacez.github.io/landing-photos-deleter/install/"],["GitHub","https://github.com/touchfalls/telegram-photos-deleter"]]},{"id":"wishlist","index":3,"title":"Вишлист","type":"Telegram-бот","tech":"Telegram Mini Apps, Cloudflare Workers, D1","summary":"Telegram-бот для списков желаний, напоминаний о днях рождения и брони подарков.","story":"Когда несколько друзей выбирают подарки из одного списка, легко купить одно и то же. Я сделал бота, который напоминает о дне рождения и позволяет заранее забронировать подарок.","url":"/projects/wishlist/","links":[["Открыть бота","https://t.me/allmywishesbot"]]},{"id":"curly","index":4,"title":"curly","type":"Сайт","tech":"Go, React, Redis, PostgreSQL","summary":"Сервис для коротких и одноразовых ссылок без регистрации.","story":"Иногда ссылку нужно передать одному человеку и закрыть после первого перехода. В curly я добавил одноразовые ссылки и возможность отозвать их до того, как получатель успеет открыть адрес.","url":"/projects/curly/","links":[["Открыть сайт","https://go.curlz.xyz"],["GitHub","https://github.com/touchfalls/shorten-url"]]},{"id":"authsecured","index":5,"title":"AuthSecured","type":"Minecraft","tech":"Java 21/25, Paper, Fabric, Argon2id, TOTP, SQLite, PostgreSQL, Redis","summary":"Авторизация по паролю и двухфакторная аутентификация (2FA) для серверов Minecraft на Paper и Fabric.","story":"Серверное решение без модификаций на стороне клиента: игроки заходят с обычного ванильного клиента. Плагин работает на Paper, Purpur, Folia, Spigot и Leaf (1.21–26.4.1), а для Fabric 26.1–26.4.1 начиная с версии 1.4.0 собирается один универсальный JAR (также есть сборки под 1.21.1 и 1.21.11). Пароли хешируются в Argon2id, поддерживаются TOTP 2FA с резервными кодами и пять языков.","url":"/projects/authsecured/","links":[["Релизы","https://github.com/touchfalls/AuthSecured/releases"],["GitHub","https://github.com/touchfalls/AuthSecured"]]},{"id":"cv","index":6,"title":"cv","type":"Утилита","tech":"Go, FFmpeg, Homebrew","summary":"Утилита для macOS, которая конвертирует фотографии, сжимает и обрезает видео из терминала.","story":"Для смены контейнера с MKV на MP4 обычно достаточно перепаковать совместимые дорожки. Я собрал частые операции с видео и фото в одну команду для macOS.","url":"/projects/cv/","links":[["GitHub","https://github.com/touchfalls/cv"]]},{"id":"film-finder","index":7,"title":"Film Finder","type":"Утилита","tech":"Go, TMDB API, Letterboxd","summary":"Поиск фильмов в терминале через TMDB с рейтингом, описанием и актёрским составом из Letterboxd.","story":"Я хотел по нескольким словам из названия находить фильм и сразу видеть актёров и их роли. Film Finder ищет совпадения через TMDB, а подробности получает со страницы Letterboxd.","url":"/projects/film-finder/","links":[["GitHub","https://github.com/touchfalls/film-finder"]]},{"id":"modwarden","index":8,"title":"ModWarden","type":"Minecraft","tech":"Java, Fabric, Minecraft","summary":"Мод Fabric сверяет моды игрока с правилами сервера и объясняет причину отказа на языке игры.","story":"Я разработал ModWarden для серверов, где у игроков разные сборки. При подключении мод проверяет установленные модификации по списку сервера и объясняет, что нужно изменить.","url":"/projects/modwarden/","links":[["GitHub","https://github.com/touchfalls/modwarden"]]}]</script>
-      </section><section id="services" class="column services">
+        <script type="application/json" id="projects-data">[{"id":"clean-cut","title":"Clean Cut","tech":"Premiere Pro, CEP, JavaScript, FFmpeg","subject":"удаление пауз в Adobe Premiere Pro","url":"/projects/clean-cut/","links":[["GitHub","https://github.com/touchfalls/clean-cut"]]},{"id":"afterhours","title":"AFTERHOURS.","tech":"Next.js, React, TypeScript, GitHub Pages","subject":"концепт-сайт закрытого клуба для фаундеров","url":"/projects/afterhours/","links":[["Открыть сайт","https://psyspacez.github.io/afterhours-portfolio/"]]},{"id":"cleaner","title":"Photo Cleaner","tech":"Go, Telegram API, HTML, CSS","subject":"как удалить старые аватарки в Telegram","url":"/projects/photo-cleaner/","links":[["GitHub","https://github.com/touchfalls/telegram-photos-deleter"],["Лендинг","https://psyspacez.github.io/landing-photos-deleter/"]]},{"id":"wishlist","title":"Вишлист","tech":"Telegram Mini Apps, Cloudflare Workers, D1","subject":"бот для бронирования подарков в Telegram","url":"/projects/wishlist/","links":[["Открыть бота","https://t.me/allmywishesbot"]]},{"id":"curly","title":"curly","tech":"Go, React, Redis, PostgreSQL","subject":"сокращатель ссылок без регистрации","url":"/projects/curly/","links":[["GitHub","https://github.com/touchfalls/shorten-url"],["Открыть сайт","https://go.curlz.xyz"]]},{"id":"authsecured","title":"AuthSecured","tech":"Java 21/25, Paper, Fabric, Argon2id, TOTP, SQLite, PostgreSQL, Redis","subject":"плагин и мод авторизации Minecraft с 2FA для Paper и Fabric","url":"/projects/authsecured/","links":[["GitHub","https://github.com/touchfalls/AuthSecured"],["Релизы","https://github.com/touchfalls/AuthSecured/releases"]]},{"id":"cv","title":"cv","tech":"Go, FFmpeg, Homebrew","subject":"конвертация MKV в MP4 и сжатие видео на Mac","url":"/projects/cv/","links":[["GitHub","https://github.com/touchfalls/cv"]]},{"id":"film-finder","title":"Film Finder","tech":"Go, TMDB API, Letterboxd","subject":"поиск фильмов через TMDB и Letterboxd в терминале","url":"/projects/film-finder/","links":[["GitHub","https://github.com/touchfalls/film-finder"]]},{"id":"modwarden","title":"ModWarden","tech":"Java, Fabric, Minecraft","subject":"проверка модов игроков на сервере Minecraft Fabric","url":"/projects/modwarden/","links":[["GitHub","https://github.com/touchfalls/modwarden"]]}]</script>
+      </section>
+      </div><section id="services" class="column services">
       <h2>Услуги</h2>
       <div class="service-rows">
         <a href="/services/telegram-bots/"><span>Разработка Telegram-ботов</span> <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a><a href="/services/websites/"><span>Разработка сайтов и лендингов</span> <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a><a href="/services/minecraft-plugins/"><span>Разработка плагинов Minecraft</span> <svg class="arrow up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg></a>
