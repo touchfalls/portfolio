@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f6f4">
+  <meta name="theme-color" content="#111110">
   <title>Clean Cut - silence removal for Adobe Premiere Pro | touchfalls</title>
   <meta name="description" content="An Adobe Premiere Pro panel that cuts silence while keeping video and audio in sync.">
   <link rel="canonical" href="https://curlz.xyz/en/projects/clean-cut/">
@@ -27,6 +27,7 @@
   <link rel="preload" href="/Onest.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://curlz.xyz/#author","name":"touchfalls","url":"https://curlz.xyz/","sameAs":["https://github.com/touchfalls","https://t.me/zqape","https://kwork.ru/user/touchfalls"]},{"@type":"WebSite","@id":"https://curlz.xyz/#website","name":"touchfalls","url":"https://curlz.xyz/","inLanguage":["ru","en"],"author":{"@id":"https://curlz.xyz/#author"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"touchfalls","item":"https://curlz.xyz/en/"},{"@type":"ListItem","position":2,"name":"Clean Cut","item":"https://curlz.xyz/en/projects/clean-cut/"}]},{"@type":"SoftwareApplication","name":"Clean Cut","url":"https://curlz.xyz/en/projects/clean-cut/","description":"An Adobe Premiere Pro panel that cuts silence while keeping video and audio in sync.","operatingSystem":"macOS","author":{"@id":"https://curlz.xyz/#author"},"image":"https://curlz.xyz/og/en-clean-cut.jpg"}]}</script>
+  <script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;document.querySelector('meta[name="theme-color"]').content=t==='dark'?'#111110':'#f6f6f4'}}catch{}</script>
   <script defer src="/site.js"></script>
 </head>
 <body data-project="clean-cut">
@@ -40,6 +41,10 @@
           <a href="#about">About</a>
         </nav>
         <div class="header-right">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.3 14.5A8.5 8.5 0 0 1 9.5 3.7a8.5 8.5 0 1 0 10.8 10.8Z"/></svg>
+          </button>
           <div class="language">
             <a lang="ru" href="/projects/clean-cut/" aria-current="false">RU</a>
             <span>/</span>
