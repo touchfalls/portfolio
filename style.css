@@ -870,6 +870,11 @@ button { border: 0; padding: 0; background: none; cursor: pointer; }
   font-size: 16px;
   line-height: 1.6;
 }
+.guide p a {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+.guide p a:hover { color: var(--accent); }
 .guide .tech,
 figcaption {
   color: var(--muted);
