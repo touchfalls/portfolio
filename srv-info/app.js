@@ -1,6 +1,18 @@
 const lang = document.documentElement.lang;
 const t = (ru, en) => lang === 'ru' ? ru : en;
 const get = id => document.getElementById(id);
+try {
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+} catch {}
+const themeToggle = get('theme-toggle');
+if (themeToggle) {
+  themeToggle.onclick = () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch {}
+  };
+}
 const address = get('server-address').textContent;
 const copy = get('ip-copy');
 copy.hidden = !navigator.clipboard;
@@ -88,7 +100,7 @@ let widget, finishVerification;
 captcha.onload = () => {
   try {
     widget = window.turnstile.render('#ap-captcha', {
-      sitekey: '0x4AAAAAAFtGdMckXwpC0pjR', language: lang, theme: 'light',
+      sitekey: '0x4AAAAAAFtGdMckXwpC0pjR', language: lang, theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light',
       appearance: 'interaction-only', execution: 'execute', size: 'compact',
       'response-field': false, retry: 'never',
       callback: token => finishVerification?.(token),

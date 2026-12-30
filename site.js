@@ -301,6 +301,17 @@ function setupRack() {
 
 if (document.getElementById('projects-data')) setupRack();
 
+const themeToggle = document.getElementById('theme-toggle');
+if (themeToggle) {
+  themeToggle.onclick = () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = next === 'dark' ? '#111110' : '#f6f6f4';
+    try { localStorage.setItem('theme', next); } catch {}
+  };
+}
+
 if (location.hostname === 'curlz.xyz') {
   const counter = 114267165;
   const ym = window.ym = (...args) => (ym.a ||= []).push(args);
