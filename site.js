@@ -5,6 +5,8 @@ function setupRack() {
   const viewport = document.getElementById('rack-viewport');
   const projects = JSON.parse(dataEl.textContent);
   const items = [...viewport.querySelectorAll('.cart-item')];
+  import('./cartridges.js').then(({ mount }) => mount(viewport, items))
+    .catch(error => console.warn('Using CSS cartridges', error));
   const captionTitle = document.getElementById('rack-title');
   const sheet = document.getElementById('project-sheet');
   const sheetSubject = document.getElementById('sheet-subject');
@@ -122,6 +124,25 @@ function setupRack() {
 }
 
 if (document.getElementById('projects-data')) setupRack();
+
+const nameToggle = document.querySelector('.name-toggle');
+if (nameToggle) {
+  const shortName = nameToggle.querySelector('.name-short');
+  const fullName = nameToggle.querySelector('.name-full');
+  const sizeName = () => {
+    const expanded = nameToggle.getAttribute('aria-expanded') === 'true';
+    nameToggle.style.width = `${(expanded ? fullName : shortName).offsetWidth}px`;
+  };
+  sizeName();
+  window.addEventListener('resize', sizeName);
+  document.fonts.ready.then(sizeName);
+  nameToggle.onclick = () => {
+    const expanded = nameToggle.getAttribute('aria-expanded') === 'true';
+    nameToggle.setAttribute('aria-expanded', String(!expanded));
+    nameToggle.setAttribute('aria-label', expanded ? 'touchfalls' : 'constantino néstor venceslao');
+    sizeName();
+  };
+}
 
 const themeToggle = document.getElementById('theme-toggle');
 if (themeToggle) {
