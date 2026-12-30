@@ -1,3 +1,10 @@
+@font-face {
+  font-family: Onest;
+  src: url(Onest.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 :root {
   --bg: #f6f6f4;
   --surface: #ffffff;
@@ -12,7 +19,7 @@
   --ease-spring: cubic-bezier(0.2, 0.9, 0.25, 1);
   background: var(--bg);
   color: var(--ink);
-  font: 400 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font: 400 15px/1.5 Onest, -apple-system, BlinkMacSystemFont, sans-serif;
   letter-spacing: normal;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
@@ -174,13 +181,13 @@ button { border: 0; padding: 0; background: none; cursor: pointer; }
 .intro-lead {
   font-size: clamp(20px, 3vw, 24px);
   line-height: 1.25;
-  font-weight: 400;
+  font-weight: 450;
   letter-spacing: -0.015em;
   color: var(--muted);
   max-width: 34ch;
 }
 .intro-lead strong {
-  font-weight: 500;
+  font-weight: 600;
   color: var(--ink);
 }
 
