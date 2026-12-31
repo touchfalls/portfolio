@@ -27,7 +27,7 @@ function sticker(item) {
 export async function mount(viewport, items) {
   const stage = viewport.querySelector('.rack-stage');
   const canvas = document.createElement('canvas');
-  const context = canvas.getContext('webgl2', { alpha: true, antialias: true });
+  const context = canvas.getContext('webgl2', { alpha: true, antialias: true, preserveDrawingBuffer: true });
   if (!context) return;
   await Promise.all([document.fonts.ready, ...items.map(item => item.querySelector('img').decode())]);
   const renderer = new T.WebGLRenderer({ canvas, context, alpha: true, antialias: true });
@@ -109,7 +109,7 @@ export async function mount(viewport, items) {
   canvas.className = 'rack-canvas';
   canvas.setAttribute('aria-hidden', 'true');
   stage.append(canvas);
-  for (const event of ['transitionrun', 'animationstart', 'transitionend']) stage.addEventListener(event, schedule);
+  for (const event of ['transitionrun', 'animationstart', 'transitionend', 'animationend']) stage.addEventListener(event, schedule);
   new ResizeObserver(schedule).observe(canvas);
   new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   new MutationObserver(schedule).observe(viewport, { attributes: true, attributeFilter: ['data-mode'] });
