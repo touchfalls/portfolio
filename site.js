@@ -5,6 +5,8 @@ function setupRack() {
   const viewport = document.getElementById('rack-viewport');
   const projects = JSON.parse(dataEl.textContent);
   const items = [...viewport.querySelectorAll('.cart-item')];
+  const stage = viewport.querySelector('.rack-stage');
+  const hero = viewport.closest('.home-hero');
   const captionTitle = document.getElementById('rack-title');
   const sheet = document.getElementById('project-sheet');
   const sheetSubject = document.getElementById('sheet-subject');
@@ -16,6 +18,15 @@ function setupRack() {
   let didDrag = false;
   let pointerStart = null;
   let swipeOffset = 0;
+
+  function updateExitDistances() {
+    if (activeIndex === null) return;
+    const stageTop = stage.getBoundingClientRect().top;
+    stage.style.setProperty('--rack-top', `${-stageTop - window.scrollY}px`);
+    stage.style.setProperty('--rack-bottom', `${hero.getBoundingClientRect().bottom - stageTop}px`);
+  }
+
+  new ResizeObserver(updateExitDistances).observe(hero);
 
   function renderSheet(itemData) {
     captionTitle.textContent = itemData.title;
@@ -39,6 +50,7 @@ function setupRack() {
     if (moveFocus) items[index].querySelector('a').focus({ preventScroll: true });
     sheet.hidden = false;
     renderSheet(projects[index]);
+    updateExitDistances();
     if (viewport.getBoundingClientRect().top < 0) viewport.scrollIntoView();
     if (window.ym && location.hostname === 'curlz.xyz') {
       window.ym(114267165, 'reachGoal', 'cartridge_open', {
