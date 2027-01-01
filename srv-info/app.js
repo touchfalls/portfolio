@@ -7,7 +7,7 @@ try {
   if (savedTheme === 'light' || savedTheme === 'dark') {
     document.documentElement.dataset.theme = savedTheme;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = savedTheme === 'dark' ? '#181917' : '#f6f6f4';
+    if (meta) meta.content = savedTheme === 'dark' ? '#181917' : '#ffffff';
   }
 } catch {}
 
@@ -17,7 +17,7 @@ if (themeToggle) {
     const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = next === 'dark' ? '#181917' : '#f6f6f4';
+    if (meta) meta.content = next === 'dark' ? '#181917' : '#ffffff';
     try { localStorage.setItem('theme', next); } catch {}
   };
 }
