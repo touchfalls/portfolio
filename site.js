@@ -5,8 +5,6 @@ function setupRack() {
   const viewport = document.getElementById('rack-viewport');
   const projects = JSON.parse(dataEl.textContent);
   const items = [...viewport.querySelectorAll('.cart-item')];
-  import('./cartridges.js').then(({ mount }) => mount(viewport, items))
-    .catch(error => console.warn('Using CSS cartridges', error));
   const captionTitle = document.getElementById('rack-title');
   const sheet = document.getElementById('project-sheet');
   const sheetSubject = document.getElementById('sheet-subject');
@@ -36,7 +34,6 @@ function setupRack() {
   function openCartridge(index) {
     const moveFocus = viewport.querySelector('.cart-trigger:focus') || sheet.contains(document.activeElement);
     activeIndex = index;
-    viewport.classList.remove('arriving');
     viewport.dataset.mode = 'open';
     items.forEach((item, i) => { item.inert = i !== index; });
     if (moveFocus) items[index].querySelector('a').focus({ preventScroll: true });
@@ -129,18 +126,21 @@ const nameToggle = document.querySelector('.name-toggle');
 if (nameToggle) {
   const shortName = nameToggle.querySelector('.name-short');
   const fullName = nameToggle.querySelector('.name-full');
-  const sizeName = () => {
-    const expanded = nameToggle.getAttribute('aria-expanded') === 'true';
+  const setWidth = expanded => {
     nameToggle.style.width = `${(expanded ? fullName : shortName).offsetWidth}px`;
   };
-  sizeName();
-  window.addEventListener('resize', sizeName);
-  document.fonts.ready.then(sizeName);
+  window.addEventListener('resize', () => {
+    if (nameToggle.style.width) setWidth(nameToggle.getAttribute('aria-expanded') === 'true');
+  });
   nameToggle.onclick = () => {
     const expanded = nameToggle.getAttribute('aria-expanded') === 'true';
-    nameToggle.setAttribute('aria-expanded', String(!expanded));
-    nameToggle.setAttribute('aria-label', expanded ? 'touchfalls' : 'constantino néstor venceslao');
-    sizeName();
+    const next = !expanded;
+    setWidth(expanded);
+    nameToggle.setAttribute('aria-expanded', String(next));
+    nameToggle.setAttribute('aria-label', next ? 'constantino néstor venceslao' : 'touchfalls');
+    // Force layout once so CSS transitions cleanly from the previous width.
+    void nameToggle.offsetWidth;
+    setWidth(next);
   };
 }
 
@@ -159,10 +159,6 @@ if (location.hostname === 'curlz.xyz') {
   const counter = 114267165;
   const ym = window.ym = (...args) => (ym.a ||= []).push(args);
   ym.l = Date.now();
-  const tag = document.createElement('script');
-  tag.async = true;
-  tag.src = 'https://mc.yandex.ru/metrika/tag.js';
-  document.head.append(tag);
   ym(counter, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true });
   const goal = name => window.ym(counter, 'reachGoal', name, { project: project || 'other', lang: document.documentElement.lang });
   if (project) goal('project_open');
@@ -174,4 +170,19 @@ if (location.hostname === 'curlz.xyz') {
     if (link.hostname === 'github.com') goal('github');
     if (link.protocol === 'mailto:') goal('email');
   });
+
+  // Load Metrica script after first interaction or idle delay to keep initial TBT near zero.
+  let loaded = false;
+  const loadMetrica = () => {
+    if (loaded) return;
+    loaded = true;
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+    document.head.append(tag);
+  };
+  for (const ev of ['pointerdown', 'keydown', 'scroll', 'touchstart']) {
+    window.addEventListener(ev, loadMetrica, { once: true, passive: true });
+  }
+  window.addEventListener('load', () => setTimeout(loadMetrica, 4500), { once: true });
 }
